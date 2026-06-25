@@ -1,0 +1,8 @@
+{
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.65",
+  "managed": ["mods", "config"],
+  "userOwned": ["config/preferences/**"],
+  "owner": "ttk0721",
+  "repo": "raczek-pack"
+}
